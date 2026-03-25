@@ -1,0 +1,2 @@
+ziWDT4fo filter=lfs diff=lfs merge=lfs -text
+project.zip filter=lfs diff=lfs merge=lfs -text
